@@ -9,7 +9,7 @@ I'm also a teaching assistant and lab instructor for the Robotics course at LabS
 
 **Open to** internships in mechanical engineering and junior roles in automation and robotics.
 
-[LinkedIn](https://www.linkedin.com/in/david-santiago-pirateque-su%C3%A1rez-831a5520b) · [dpirateque@unal.edu.co](mailto:dpirateque@unal.edu.co)
+[LinkedIn](https://www.linkedin.com/in/david-santiago-pirateque-su%C3%A1rez-831a5520b) · [dpirateque@unal.edu.co](mailto:dpirateque@unal.edu.co) · [santiago.pirateque@gmail.com](mailto:santiago.pirateque@gmail.com)
 
 ## Featured projects
 
