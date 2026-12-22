@@ -22,7 +22,7 @@ I'm also a teaching assistant and lab instructor for the Robotics course at LabS
       <p><b>RAPID, RobotStudio, Python, YOLO, Arduino</b><br>Team of four. <a href="https://github.com/DavidPirateque/Robotica/tree/main/Semestre%202026-I/Proyecto%20Final%20-%20Celda%20de%20clasificaci%C3%B3n%20ABB%20IRB%20140">See the project</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DavidPirateque/Flexibilidad-de-Tuberias"><img src="assets/piping.jpg" alt="3D stress plot of a pipe branch connected to a pump" width="100%"></a>
+      <a href="https://github.com/DavidPirateque/Flexibilidad-de-Tuberias"><img src="assets/pump-piping.jpg" alt="3D model of four motor pumps and their discharge piping, coloured by thermal displacement" width="100%"></a>
       <h3>Crude-oil pump piping</h3>
       <p>Flexibility analysis of the suction and discharge lines of four pumps: stresses, displacements and nozzle loads. We checked our own 3D beam solver against CAESAR II, within 1.5 mm RMS in displacement.</p>
       <p><b>CAESAR II, ASME B31.3, API 610</b><br>With <a href="https://github.com/Nicolas-Eule">Nicolás Garzón</a>, in the IDOM and UNAL course. <a href="https://github.com/DavidPirateque/Flexibilidad-de-Tuberias">See the project</a> or <a href="https://davidpirateque.github.io/Flexibilidad-de-Tuberias/">open the 3D viewer</a></p>
